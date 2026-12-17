@@ -46,14 +46,6 @@
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "CITATION.cff",
-      "source_sha256": "c17d67c09df1546ce3497e7e71be23cd2ad279854c903d3f4c02ec210f848970",
-      "source_lines": 11,
-      "reader_sha256": "aa174424edf1835024edfad83de440f5dfd5b211a932022f736d027aa486f551",
-      "reader_lines": 11,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "Challenge.lean",
       "source_sha256": "1fea484cc21b5ea498a28939170839baf9901cfb66ee8a233d3a6bad121e4117",
       "source_lines": 103,
