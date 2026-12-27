@@ -101,6 +101,15 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Electron. J. Combin. 26(1) (2019), #P1.28 (arXiv:1707.07945v2, 22 pp.). Contextual background (initially abstract-screened; published metadata verified and primary arXiv PDF subsequently read: Abstract, Section 1, Conjectures TD and C, main theorem statement) on binary weights of modular sums connected to the Cusick and Tu-Deng conjectures."
+  - title: "Maximizing the number of integer pairs summing to powers of 2 via graph labeling and solving restricted systems of linear (in)equations"
+    authors:
+      - "Max A. Alekseyev"
+    id: "arXiv:2303.02872"
+    type: paper
+    location: "https://arxiv.org/abs/2303.02872"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
