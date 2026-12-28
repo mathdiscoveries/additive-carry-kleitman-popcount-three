@@ -1,4 +1,8 @@
-"""Generate publication-grade figures for additive-carry-kleitman-popcount-three."""
+"""Draw hero_graphic.png and proof_architecture.png for additive-carry-kleitman-popcount-three.
+
+Panel A of the hero computes its matrix here.  The maxima plotted in panel B
+are written below; compute.py computes the same values.
+"""
 
 from pathlib import Path
 import matplotlib
@@ -114,7 +118,7 @@ def make_hero() -> None:
     ax1.legend(
         handles=[p_ok, p_no, p_dot, p_diag],
         loc="upper right",
-        fontsize=6.5,
+        fontsize=7.0,
         frameon=True,
         facecolor="white",
         framealpha=0.94,
@@ -161,7 +165,7 @@ def make_hero() -> None:
     )
 
     ax2.set_xticks(ks)
-    ax2.set_ylim(-0.6, 16.2)
+    ax2.set_ylim(-1.6, 16.2)
     ax2.set_yticks([0, 2, 4, 6, 8, 10, 12, 14, 16])
     ax2.set_xlim(2.7, 7.3)
     ax2.set_xlabel("Bit-length $k$ (domain $[0, 2^k)$)")
@@ -170,7 +174,7 @@ def make_hero() -> None:
     ax2.grid(True, linestyle=":", alpha=0.45)
     ax2.legend(
         loc="lower right",
-        fontsize=6.2,
+        fontsize=7.0,
         frameon=True,
         facecolor="white",
         framealpha=0.97,
@@ -194,12 +198,13 @@ def make_hero() -> None:
         ha="center", va="center", fontsize=9.2, fontweight="bold", color="#102542",
     )
     bullets = [
-        (r"$\bullet$ $\mathbf{Main}$: $|S| \leq 2k$ for all $k \geq 4$ (sharp)", 73, "#0f172a"),
-        (r"$\bullet$ $\mathbf{Cutoff}$: $k=3$ attains $|S|=8 > 6$", 59, "#0f172a"),
-        (r"$\bullet$ $\mathbf{Carry\ ext.}$: $k=4$, $7 \in S$, $7+9=16$ ($w_2=1$)", 45, "#0f172a"),
-        (r"$\bullet$ $\mathbf{Bipartite}$ ($m\!\geq\!3$, $|E|,|O|\!\geq\!2$):", 31, "#0f172a"),
-        (r"    $w_2(x+y) \leq 2 \Rightarrow |E|+|O| \leq 2m+2$", 21, "#0f172a"),
-        (r"$\bullet$ $\mathbf{Lean\ 4}$: 9/9 compared $\cdot$ 0 sorry $\cdot$ std axioms", 10, "#102542"),
+        (r"$\bullet$ $\mathbf{Main}$: $|S| \leq 2k$ for all $k \geq 4$ (sharp)", 75, "#0f172a"),
+        (r"$\bullet$ $\mathbf{Cutoff}$: $k=3$ attains $|S|=8 > 6$", 63, "#0f172a"),
+        (r"$\bullet$ $\mathbf{Carry\ ext.}$: $k=4$, $7 \in S$, $7+9=16$ ($w_2=1$)", 51, "#0f172a"),
+        (r"$\bullet$ $\mathbf{Bipartite}$: $m\!\geq\!3$, $E,O \subseteq [0,2^m)$, $|E|,|O|\!\geq\!2$,", 39, "#0f172a"),
+        (r"    $w_2(x+y) \leq 2$ for all $x \in E$, $y \in O$", 30, "#0f172a"),
+        (r"    $\Rightarrow |E|+|O| \leq 2m+2$", 21, "#0f172a"),
+        (r"$\bullet$ $\mathbf{Lean\ 4}$: 9/9 theorems proved, no sorry in proofs", 9, "#102542"),
     ]
     for line, y_b, col in bullets:
         ax3.text(5.5, y_b, line, ha="left", va="center",
@@ -288,7 +293,7 @@ def make_proof_architecture() -> None:
     box(
         0.15, 1.68, 2.55, 1.05,
         "Branch 1: |O| \u2264 2",
-        "Induction on E \u2286 [0, 2^k):\n|E| \u2264 2k  \u21d2  |S| \u2264 2k + 2",
+        "Inductive hypothesis for k on E:\n|E| \u2264 2k  \u21d2  |S| \u2264 2k + 2",
         "#eef8f0", "#2d6a4f",
     )
     box(
@@ -300,7 +305,7 @@ def make_proof_architecture() -> None:
     box(
         6.52, 1.68, 3.33, 1.05,
         "Branch 3: |E|, |O| \u2265 2 (Thms. 5, 7)",
-        "Coupled mutual induction P(m), Q(m):\nE \u00d7 O with w_2(x+y+c) \u2264 2 (c \u2208 {0, 1})\nobeys |E| + |O| \u2264 2m + 2 (m \u2265 3)",
+        "Coupled P(m) (c = 0), Q(m) (c = 1), m \u2265 3:\nE, O \u2286 [0, 2^m), w_2(x+y+c) \u2264 2 on E \u00d7 O\n\u21d2 |E| + |O| \u2264 2m + 2;  used with m = k, c = 0",
         "#fdf2f8", "#9d174d",
     )
 
@@ -314,7 +319,7 @@ def make_proof_architecture() -> None:
     box(
         5.00, 0.12, 4.85, 1.12,
         "Base m = 3 Involutions & Block Coupling",
-        "c = 0: x \u2194 7 \u2212 x (sum 7);  c = 1: (0 6)(1 5)(2 4)(3 7) (7, 11)\nStep r \u2192 r+1: two w_2 \u2264 2 blocks (P, Q) + two w_2 \u2264 1 blocks\nLinear arithmetic closes a + b + p + q \u2264 2r + 4",
+        "c = 0: x \u2194 7 \u2212 x (sum 7);  c = 1: (0 6)(1 5)(2 4)(3 7) (sum + 1: 7, 11)\nStep r \u2192 r+1: two w_2 \u2264 2 blocks, (P, Q) if c = 0, (Q, Q) if c = 1,\n+ two w_2 \u2264 1 blocks  \u21d2  a + b + p + q \u2264 2r + 4",
         "#fefce8", "#a16207",
     )
 
