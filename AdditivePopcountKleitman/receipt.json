@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "AdditivePopcountKleitman/Verify.lean",
-  "print_axioms_statements": 11,
+  "declarations_verified": 11,
+  "axioms_stdout_sha256": "ebd4314b1c70ae276a504f5f8e1c8973d906e67fa4eb37956ed672155eeff98b",
   "kernel_bound": true,
   "spec_footguns": [],
   "fidelity": {
@@ -21,210 +22,6 @@
     },
     "errors": []
   },
-  "target": "AdditivePopcountKleitman",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "AdditivePopcountKleitman/Sanity.lean",
-  "source_files": 5,
-  "sources_sha256": "4f14fc220858e4a724a8caef4237468581de4650d9edc49f6f52fb09e2bd3b27",
-  "per_file_sha256": {
-    "AdditivePopcountKleitman.lean": "4521979cf9d70c90930ea4e7468116f4aeab0b2a99c9db0a4fc7869762ef914c",
-    "AdditivePopcountKleitman/Basic.lean": "ea3acf240ffe58b06c661931b2cf9da4777470ed47531770cec3dbe0e2413c1f",
-    "AdditivePopcountKleitman/Defs.lean": "88f239d8c373047184d1669aaa261a5788350a576b0554f7960a342ae6bb9503",
-    "AdditivePopcountKleitman/Sanity.lean": "83becfb50510c37ffa9885d6449c027a443f03fbb15ca39166a17b37f58e499f",
-    "AdditivePopcountKleitman/Verify.lean": "154d2d4e36984812e3108d92fca4f1ba11137ac98167deba2e2160038a534aa9"
-  },
-  "inputs_sha256": {
-    "AdditivePopcountKleitman/Verify.lean": "154d2d4e36984812e3108d92fca4f1ba11137ac98167deba2e2160038a534aa9",
-    "AdditivePopcountKleitman.lean": "4521979cf9d70c90930ea4e7468116f4aeab0b2a99c9db0a4fc7869762ef914c",
-    "AdditivePopcountKleitman/Basic.lean": "ea3acf240ffe58b06c661931b2cf9da4777470ed47531770cec3dbe0e2413c1f",
-    "AdditivePopcountKleitman/Defs.lean": "88f239d8c373047184d1669aaa261a5788350a576b0554f7960a342ae6bb9503",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "eaa31d3d61d9d5a10696fca2b526a2dacbd6bc0f3904a20c921f1bacdc03602d"
-  },
-  "per_file_code_signatures": {
-    "AdditivePopcountKleitman.lean": {
-      "code_sha256": "69aa94a79b8b09b9a6c3f706e0dc715a45fa83cba8eee810e9f3c750ab58fbb3",
-      "code_lines": 3,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AdditivePopcountKleitman/Basic.lean": {
-      "code_sha256": "31a5e4744421476555b84744c2ad119db11595c03ea473f1515588ccfcc3f277",
-      "code_lines": 778,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          139,
-          false,
-          "mod_doc"
-        ],
-        [
-          389,
-          false,
-          "mod_doc"
-        ],
-        [
-          535,
-          false,
-          "mod_doc"
-        ],
-        [
-          535,
-          false,
-          "decl_doc"
-        ],
-        [
-          560,
-          false,
-          "decl_doc"
-        ],
-        [
-          566,
-          false,
-          "decl_doc"
-        ],
-        [
-          572,
-          false,
-          "decl_doc"
-        ],
-        [
-          603,
-          false,
-          "decl_doc"
-        ],
-        [
-          622,
-          false,
-          "decl_doc"
-        ],
-        [
-          640,
-          false,
-          "decl_doc"
-        ],
-        [
-          751,
-          false,
-          "decl_doc"
-        ],
-        [
-          762,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AdditivePopcountKleitman/Defs.lean": {
-      "code_sha256": "7e286987df876f41e5afcaa2ed274171dc678e51d244a3860a6792c43e1136f8",
-      "code_lines": 10,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AdditivePopcountKleitman/Sanity.lean": {
-      "code_sha256": "681357cf2dd9e040b7e3a26f1d02a32019dac490257fc455737e169ac8c5c741",
-      "code_lines": 63,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          18,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "AdditivePopcountKleitman/Verify.lean": {
-      "code_sha256": "64f5f32a153c1f4548237cb406f27b2d81a7f511af804c0b84182df757b8da73",
-      "code_lines": 24,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "eaa31d3d61d9d5a10696fca2b526a2dacbd6bc0f3904a20c921f1bacdc03602d",
-    "lakefile.toml": "48eea8815dcd9f0a57eb427cc3e13315cb38c78db9afd5d02d042ce4e85d9926"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "AdditivePopcountKleitman.Sanity.binWeight_neg",
-      "AdditivePopcountKleitman.Sanity.pop3_clique_card_le_eight_of_lt_sixteen_nonvacuous",
-      "AdditivePopcountKleitman.Sanity.isPop3SumClique_pos",
-      "AdditivePopcountKleitman.Sanity.sharpness_family_nonvacuous",
-      "AdditivePopcountKleitman.Sanity.pop2_biclique_card_le_nonvacuous",
-      "AdditivePopcountKleitman.Sanity.pop2_shifted_biclique_card_le_nonvacuous",
-      "AdditivePopcountKleitman.Sanity.pop2_clique_card_le_nonvacuous",
-      "AdditivePopcountKleitman.Sanity.shifted_pop3_clique_card_le_nonvacuous",
-      "AdditivePopcountKleitman.Sanity.binWeight_pos",
-      "AdditivePopcountKleitman.Sanity.isPop3SumClique_neg",
-      "AdditivePopcountKleitman.Sanity.additive_popcount_three_kleitman_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 7,
-    "positive_tests": 2,
-    "negative_tests": 2,
-    "errors": []
-  },
-  "declarations_verified": 11,
-  "axioms_stdout_sha256": "ebd4314b1c70ae276a504f5f8e1c8973d906e67fa4eb37956ed672155eeff98b",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -240,9 +37,13 @@
       "AdditivePopcountKleitman.pop2_clique_card_le": "∀ (k : Nat),   instLENat.le 3 k →     ∀ (S : Finset Nat),       (∀ (x : Nat), SetLike.instMembership.mem S x → instLTNat.lt x (instHPow.hPow 2 k)) →         (∀ (a : Nat),             SetLike.instMembership.mem S a →               ∀ (b : Nat),                 SetLike.instMembership.mem S b →                   Ne a b → instLENat.le (AdditivePopcountKleitman.binWeight (instHAdd.hAdd a b)) 2) →           instLENat.le S.card (instHAdd.hAdd k 1)",
       "AdditivePopcountKleitman.shifted_pop3_clique_card_le": "∀ (m : Nat),   instLENat.le 4 m →     ∀ (O : Finset Nat),       (∀ (y : Nat), SetLike.instMembership.mem O y → instLTNat.lt y (instHPow.hPow 2 m)) →         (∀ (a : Nat),             SetLike.instMembership.mem O a →               ∀ (b : Nat),                 SetLike.instMembership.mem O b →                   Ne a b → instLENat.le (AdditivePopcountKleitman.binWeight (instHAdd.hAdd (instHAdd.hAdd a b) 1)) 3) →           instLENat.le O.card (instHAdd.hAdd m 4)"
     },
+    "verify_axiom_queries_count": 11,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
     "spec_comparator_checked": 11,
+    "spec_comparator_theorems_checked": 9,
+    "spec_comparator_definitions_checked": 2,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -281,6 +82,17 @@
       "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": 9,
       "AdditivePopcountKleitman.pop2_clique_card_le": 5,
       "AdditivePopcountKleitman.shifted_pop3_clique_card_le": 5
+    },
+    "witness_coverage": {
+      "AdditivePopcountKleitman.additive_popcount_three_kleitman": "required",
+      "AdditivePopcountKleitman.sharpness_family": "required",
+      "AdditivePopcountKleitman.cutoff_k3_exceeds_six": "inapplicable",
+      "AdditivePopcountKleitman.carry_extremizer_k4": "inapplicable",
+      "AdditivePopcountKleitman.pop3_clique_card_le_eight_of_lt_sixteen": "required",
+      "AdditivePopcountKleitman.pop2_biclique_card_le": "required",
+      "AdditivePopcountKleitman.pop2_shifted_biclique_card_le": "required",
+      "AdditivePopcountKleitman.pop2_clique_card_le": "required",
+      "AdditivePopcountKleitman.shifted_pop3_clique_card_le": "required"
     },
     "nonvacuity": {
       "AdditivePopcountKleitman.additive_popcount_three_kleitman": "∃ (k : ℕ) (_ : 4 ≤ k) (S : Finset ℕ) (_ : ∀ x ∈ S, x < 2 ^ k) (_ : AdditivePopcountKleitman.IsPop3SumClique S), True",
@@ -488,5 +300,207 @@
         "AdditivePopcountKleitman.Sanity.isPop3SumClique_neg"
       ]
     }
+  },
+  "target": "AdditivePopcountKleitman",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "AdditivePopcountKleitman/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "a6c576242dd06b7c30886575e199197338d56163d10a3627f548d17a69c4e8b1",
+  "per_file_sha256": {
+    "AdditivePopcountKleitman.lean": "4521979cf9d70c90930ea4e7468116f4aeab0b2a99c9db0a4fc7869762ef914c",
+    "AdditivePopcountKleitman/Basic.lean": "c3ab3cf1c0786f8b18540ea915ba318119f30f1ebb95e33a969911131a98e108",
+    "AdditivePopcountKleitman/Defs.lean": "88f239d8c373047184d1669aaa261a5788350a576b0554f7960a342ae6bb9503",
+    "AdditivePopcountKleitman/Sanity.lean": "0f93ff9c4760fd57c865fc18bd7d09660f02e5614ee77b470f938b8c6a8d64e7",
+    "AdditivePopcountKleitman/Verify.lean": "154d2d4e36984812e3108d92fca4f1ba11137ac98167deba2e2160038a534aa9"
+  },
+  "inputs_sha256": {
+    "AdditivePopcountKleitman/Verify.lean": "154d2d4e36984812e3108d92fca4f1ba11137ac98167deba2e2160038a534aa9",
+    "AdditivePopcountKleitman.lean": "4521979cf9d70c90930ea4e7468116f4aeab0b2a99c9db0a4fc7869762ef914c",
+    "AdditivePopcountKleitman/Basic.lean": "c3ab3cf1c0786f8b18540ea915ba318119f30f1ebb95e33a969911131a98e108",
+    "AdditivePopcountKleitman/Defs.lean": "88f239d8c373047184d1669aaa261a5788350a576b0554f7960a342ae6bb9503",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "eaa31d3d61d9d5a10696fca2b526a2dacbd6bc0f3904a20c921f1bacdc03602d"
+  },
+  "per_file_code_signatures": {
+    "AdditivePopcountKleitman.lean": {
+      "code_sha256": "69aa94a79b8b09b9a6c3f706e0dc715a45fa83cba8eee810e9f3c750ab58fbb3",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Basic.lean": {
+      "code_sha256": "6f172a038a8a7542264c3d360b4701132e01ecc68b0f36c266191e954011ee6d",
+      "code_lines": 781,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          142,
+          false,
+          "mod_doc"
+        ],
+        [
+          392,
+          false,
+          "mod_doc"
+        ],
+        [
+          538,
+          false,
+          "mod_doc"
+        ],
+        [
+          538,
+          false,
+          "decl_doc"
+        ],
+        [
+          563,
+          false,
+          "decl_doc"
+        ],
+        [
+          569,
+          false,
+          "decl_doc"
+        ],
+        [
+          575,
+          false,
+          "decl_doc"
+        ],
+        [
+          606,
+          false,
+          "decl_doc"
+        ],
+        [
+          625,
+          false,
+          "decl_doc"
+        ],
+        [
+          643,
+          false,
+          "decl_doc"
+        ],
+        [
+          754,
+          false,
+          "decl_doc"
+        ],
+        [
+          765,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Defs.lean": {
+      "code_sha256": "7e286987df876f41e5afcaa2ed274171dc678e51d244a3860a6792c43e1136f8",
+      "code_lines": 10,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Sanity.lean": {
+      "code_sha256": "e93a6b286457d0070fedc187dd5ec74d7cd61001852a4aa1c7bd10de07c8d533",
+      "code_lines": 62,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "AdditivePopcountKleitman/Verify.lean": {
+      "code_sha256": "64f5f32a153c1f4548237cb406f27b2d81a7f511af804c0b84182df757b8da73",
+      "code_lines": 24,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "eaa31d3d61d9d5a10696fca2b526a2dacbd6bc0f3904a20c921f1bacdc03602d",
+    "lakefile.toml": "48eea8815dcd9f0a57eb427cc3e13315cb38c78db9afd5d02d042ce4e85d9926"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "AdditivePopcountKleitman.Sanity.binWeight_neg",
+      "AdditivePopcountKleitman.Sanity.pop3_clique_card_le_eight_of_lt_sixteen_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.isPop3SumClique_pos",
+      "AdditivePopcountKleitman.Sanity.sharpness_family_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.pop2_biclique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.pop2_shifted_biclique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.pop2_clique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.shifted_pop3_clique_card_le_nonvacuous",
+      "AdditivePopcountKleitman.Sanity.binWeight_pos",
+      "AdditivePopcountKleitman.Sanity.isPop3SumClique_neg",
+      "AdditivePopcountKleitman.Sanity.additive_popcount_three_kleitman_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 7,
+    "positive_tests": 2,
+    "negative_tests": 2,
+    "errors": []
   }
 }

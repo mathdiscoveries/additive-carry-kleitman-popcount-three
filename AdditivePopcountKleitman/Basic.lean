@@ -6,12 +6,15 @@ Authors: Tyler B. Hughes
 module
 
 public import AdditivePopcountKleitman.Defs
+public import Mathlib.Algebra.Ring.Parity
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Data.Nat.Digits.Defs
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.SplitIfs
 
 import Mathlib.Data.Nat.Digits.Lemmas
 import Mathlib.Data.Nat.Size
-import Mathlib.Tactic
 
 /-!
 # Pure-Kernel Proofs for `AdditivePopcountKleitman`
@@ -21,12 +24,20 @@ Proves all 9 compared theorems declared in `Challenge.lean`:
    in `[0, 2^k)` (`k ≥ 4`).
 2. `sharpness_family`: universal `2k` construction for all `k ≥ 4`.
 3. `cutoff_k3_exceeds_six`: `k = 3` threshold sharpness (`{0, ..., 7}`, size `8 > 6`).
-4. `carry_extremizer_k4`: `k = 4` carry-cancellation extremizer `{0, 1, 2, 3, 4, 5, 7, 9}`.
+4. `carry_extremizer_k4`: at `k = 4` there is a popcount-`≤ 3` sum clique of eight elements in
+   `[0, 2^4)` with an element of binary weight `3`. The proof uses the witness
+   `{0, 1, 2, 3, 4, 5, 7, 9}`, where `7 + 9 = 16`.
 5. `pop3_clique_card_le_eight_of_lt_sixteen`: `k = 4` pairing-involution base case (`|S| ≤ 8`).
-6. `pop2_biclique_card_le`: unshifted popcount-`≤ 2` bipartite bound (`|E| + |O| ≤ 2m + 2`).
-7. `pop2_shifted_biclique_card_le`: shifted popcount-`≤ 2` bipartite bound (`|E| + |O| ≤ 2m + 2`).
-8. `pop2_clique_card_le`: popcount-`≤ 2` sum clique bound (`|S| ≤ k + 1`, `k ≥ 3`).
-9. `shifted_pop3_clique_card_le`: shifted popcount-`≤ 3` sum clique bound (`|O| ≤ m + 4`, `m ≥ 4`).
+6. `pop2_biclique_card_le`: unshifted popcount-`≤ 2` bipartite bound (`|E| + |O| ≤ 2m + 2` for
+   `E, O ⊆ [0, 2^m)`, `m ≥ 3`, `|E|, |O| ≥ 2`, if `binWeight (x + y) ≤ 2` for all `x ∈ E`,
+   `y ∈ O`).
+7. `pop2_shifted_biclique_card_le`: shifted popcount-`≤ 2` bipartite bound (`|E| + |O| ≤ 2m + 2` for
+   `E, O ⊆ [0, 2^m)`, `m ≥ 3`, `|E|, |O| ≥ 2`, if `binWeight (x + y + 1) ≤ 2` for all `x ∈ E`,
+   `y ∈ O`).
+8. `pop2_clique_card_le` gives `|S| ≤ k + 1` for `k ≥ 3` and `S ⊆ [0, 2^k)` if
+   `binWeight (a + b) ≤ 2` for all distinct `a, b ∈ S`.
+9. `shifted_pop3_clique_card_le` gives `|O| ≤ m + 4` for `m ≥ 4` and `O ⊆ [0, 2^m)` if
+   `binWeight (a + b + 1) ≤ 3` for all distinct `a, b ∈ O`.
 
 Zero `sorry`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only.
 Generated and checked by AI systems.

@@ -7,8 +7,6 @@ module
 
 public import AdditivePopcountKleitman
 
-import Mathlib.Tactic
-
 /-!
 # Kernel-Checked Hypothesis-Satisfiability Witnesses and Definition Tests (`AdditivePopcountKleitman.Sanity`)
 
