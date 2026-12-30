@@ -1,4 +1,4 @@
-# Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)
+# Sharp 2k bound for binary popcount <= 3 sum cliques in [0, 2^k)
 
 Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 

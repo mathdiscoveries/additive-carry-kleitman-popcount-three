@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)",
+  "title": "Sharp 2k bound for binary popcount <= 3 sum cliques in [0, 2^k)",
   "creators": [
     {
       "name": "Hughes, Tyler B.",

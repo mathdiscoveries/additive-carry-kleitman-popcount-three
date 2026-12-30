@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)"
+  name: "Sharp 2k bound for binary popcount <= 3 sum cliques in [0, 2^k)"
   description: >-
     This Lean 4 package proves nine theorems unconditionally.
     Let binWeight(n) count the ones in n's binary expansion.
@@ -29,7 +29,7 @@ classification:
   msc2020: ["05D05", "11A63", "11B75"]
 
 sources:
-  - title: "Sharp 2k Bound for Binary Popcount-<= 3 Sum Cliques in [0, 2^k)"
+  - title: "Sharp 2k bound for binary popcount <= 3 sum cliques in [0, 2^k)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25190448"
